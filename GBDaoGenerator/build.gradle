@@ -6,13 +6,16 @@ archivesBaseName = 'gadgetbridge-daogenerator'
 
 dependencies {
     // https://github.com/Freeyourgadget/greenDAO/tree/fyg
-    implementation 'com.github.Freeyourgadget:greendao:1998d7cd2d21f662c6044f6ccf3b3a251bbad341'
+    implementation 'org.freemarker:freemarker:2.3.23'
 }
 
 sourceSets {
     main {
         java {
-            srcDir 'src'
+            srcDirs = ['src', 'src-lib']
+        }
+        resources {
+            srcDir 'src-lib-template'
         }
     }
 }
